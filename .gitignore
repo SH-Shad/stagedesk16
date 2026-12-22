@@ -1,0 +1,10 @@
+# Private: passcode, private keys, your mixes and logs. Never upload these.
+data/
+backups/
+recordings/
+backup music/
+
+# macOS and editors
+.DS_Store
+*.log
+*.tmp
