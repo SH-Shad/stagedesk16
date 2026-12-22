@@ -227,3 +227,7 @@ macOS may ask for the apps' permissions again after a rebuild.
 ## Credits
 
 The AI voice filter is [RNNoise](https://github.com/xiph/rnnoise), packaged by [Shiguredo](https://github.com/shiguredo/rnnoise-wasm). Its licenses are in [`public/voice/LICENSES.txt`](public/voice/LICENSES.txt).
+
+## License
+
+Stagedesk16 is available under the [MIT License](LICENSE). The AI voice filter in `public/voice` has its own licenses, listed in [`public/voice/LICENSES.txt`](public/voice/LICENSES.txt).
